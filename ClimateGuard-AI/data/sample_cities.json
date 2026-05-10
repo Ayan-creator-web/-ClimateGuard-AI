@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Mumbai",
+    "country": "India",
+    "lat": 19.076,
+    "lon": 72.877,
+    "profile": "Coastal city with high humidity and monsoon rains"
+  },
+  {
+    "name": "Delhi",
+    "country": "India",
+    "lat": 28.614,
+    "lon": 77.202,
+    "profile": "Capital with extreme summer heat and poor winter AQI"
+  },
+  {
+    "name": "Kolkata",
+    "country": "India",
+    "lat": 22.573,
+    "lon": 88.363,
+    "profile": "Tropical city, prone to thunderstorms and humidity"
+  },
+  {
+    "name": "Bangalore",
+    "country": "India",
+    "lat": 12.972,
+    "lon": 77.594,
+    "profile": "Pleasant climate year-round, occasional showers"
+  },
+  {
+    "name": "Chennai",
+    "country": "India",
+    "lat": 13.083,
+    "lon": 80.270,
+    "profile": "Hot and humid, cyclone-prone coastal city"
+  },
+  {
+    "name": "London",
+    "country": "UK",
+    "lat": 51.508,
+    "lon": -0.128,
+    "profile": "Mild and rainy, frequent overcast conditions"
+  },
+  {
+    "name": "New York",
+    "country": "USA",
+    "lat": 40.713,
+    "lon": -74.006,
+    "profile": "Four seasons, hot summers and cold winters"
+  },
+  {
+    "name": "Tokyo",
+    "country": "Japan",
+    "lat": 35.682,
+    "lon": 139.691,
+    "profile": "Humid subtropical, typhoon-prone in summer"
+  },
+  {
+    "name": "Dubai",
+    "country": "UAE",
+    "lat": 25.204,
+    "lon": 55.270,
+    "profile": "Extreme heat, low rainfall, desert climate"
+  }
+]
